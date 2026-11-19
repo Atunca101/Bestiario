@@ -1,0 +1,22 @@
+h1 {
+    text-align: center;                             
+}
+div {
+border: 1px solid #000000;
+background-color: lightcoral;
+-moz-border-radius: 7px;
+-webkit-border-radius: 7px;
+padding: 10px;
+width: 800px;
+margin: 0 auto;
+}
+
+.monster-card {
+    display: block;
+    padding: 12px;
+    background: #242424;
+    border: 1px solid #3a3a3a;
+    border-radius: 16px;
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
