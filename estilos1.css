@@ -1,3 +1,8 @@
+body {
+    background-image: url(imagenes/monster-hunter-monsters-1920-x-1080-wallpaper-q0oyw0os11hl81d2.webp);
+    background-size: 1650px;
+    background-attachment: fixed;
+}
 h1 {
     text-align: center;                             
 }
@@ -19,4 +24,23 @@ margin: 0 auto;
     border-radius: 16px;
     color: #fff;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+}
+
+img {
+    width: 186px;
+    height: 186px;
+}
+table {
+    margin: auto;
+  
+}
+.ultima-fila th:first-child {
+    padding-left: 50%;
+}
+
+.ultima-fila th:last-child {
+    padding-right: 50%;
 }
