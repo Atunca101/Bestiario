@@ -37,6 +37,16 @@ table {
     margin: auto;
   
 }
+.categoria th {
+    padding: 14px 8px 6px;
+    text-decoration: underline;
+    border-radius: 0%;
+    background: none;
+    color: rgb(0, 0, 0);
+    font-size: 1.25rem;
+    
+}
+
 .ultima-fila th:first-child {
     padding-left: 50%;
 }
