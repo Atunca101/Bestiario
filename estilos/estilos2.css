@@ -1,3 +1,24 @@
 main {
     background-color: grey;
 }
+table{
+    float: right;
+    width: 200px;
+    height: 300px;
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+th {
+    border: 2px solid black;
+}
+td {
+    border: 2px solid black;
+}
+img{
+    width: 300px;
+    height: 300px;
+}
+.elementos {
+    width: 35px;
+    height: 35px;
+}
