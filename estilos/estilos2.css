@@ -18,12 +18,14 @@ table{
     height: 300px;
     border-collapse: collapse;
     border: 2px solid lightskyblue;
+
 }
 th {
     border: 2px solid lightskyblue;
 }
 td {
     border: 2px solid lightskyblue;
+    text-align: center;
 }
 img{
     width: 300px;
@@ -43,6 +45,23 @@ img{
 }
 a:any-link {
     color:mediumaquamarine;
+}
+.navegacion-fichas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 1400px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 16px auto;
+}
+.navegacion-fichas p {
+    margin: 0;
+}
+.enlaces-fichas {
+    display: flex;
+    gap: 16px;
 }
 .gif {
     width: 450px;
