@@ -1,6 +1,8 @@
 body {
     background-image: url(../imagenes/monster-hunter-monsters-1920-x-1080-wallpaper-q0oyw0os11hl81d2.webp);
-    background-size: 1900px;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
     background-attachment: fixed;
 }
 h1 {
